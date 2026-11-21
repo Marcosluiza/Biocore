@@ -1375,9 +1375,9 @@ def mostrar_links():
     st.link_button(
     
     "💰 Usar BIOCoins — Corpo e Mente",
-    "https://www.instagram.com/kris_kaetite?dmpr=ODE2dHlwaXZ0aTdt",
+    "https://www.instagram.com/massoterapeuuta_kris?gwpx=djIwYmk0OWRueGJr",
     use_container_width=True
-)
+    )
 
     st.caption(
         "Encontre produtos recomendados pelo BioCore."
