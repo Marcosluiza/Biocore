@@ -986,7 +986,16 @@ def enviar_foto_semanal(participante_id):
     st.subheader("📸 Foto semanal")
 
     st.write(
-        "Recompensa: 70 BIO após aprovação."
+        st.write(
+    "📸 Recompensa: 70 BIO após aprovação."
+)
+
+st.info(
+    "A foto semanal pode ser enviada a cada 7 dias. "
+    "Você NÃO precisa treinar durante os 7 dias para enviar sua foto. "
+    "O intervalo é contado a partir da data do último envio, "
+    "e não da quantidade de treinos realizados."
+)
     )
 
     sete_dias = (
